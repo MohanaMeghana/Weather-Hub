@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather-Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌤 Weather-Hub</h1>
+
+        <p class="subtitle">
+            Your Weather, Your City
+        </p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name"
+            >
+
+            <button onclick="getWeather()">
+                Search
+            </button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="weather">
+
+            <h2 id="cityName">Welcome!</h2>
+
+            <div id="weatherIcon">🌍</div>
+
+            <h1 id="temperature">--°C</h1>
+
+            <p id="condition">Search for a city</p>
+
+            <div class="details">
+
+                <div class="weather-card">
+                    <p>💧 Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="weather-card">
+                    <p>🌬 Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+            <p>Made with ❤️ by Meghana</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
